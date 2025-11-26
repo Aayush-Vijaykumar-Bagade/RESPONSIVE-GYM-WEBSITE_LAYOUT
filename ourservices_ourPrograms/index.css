@@ -1,0 +1,98 @@
+ body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #222;
+    }
+@media (min-width:375px) {
+     .hero {
+        background-image:url(/image/landscape2.jpg);
+        background-size: cover;
+     }
+}
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b') center/cover no-repeat;
+      padding: 90px 20px;
+      text-align: center;
+      color: white;
+    }
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* Section */
+    .section {
+      padding: 50px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .program-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    /* Program Card */
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;      
+transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h3 {
+      margin-top: 0;
+      font-size: 22px;
+      font-weight: bold;
+      color: #ff5e00;
+    }
+    .card p {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #ff5e00;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background: #111;
+      color: #ccc;
+      padding: 25px;
+      margin-top: 40px;
+    }
+    
+   .fa-brands{
+    
+  margin-left: 15px;
+  padding: 10px;
+   }
+   
+   #icon{
+    display: flex;
+     flex-direction: row;
+     align-items: center;
+    align-content: center;
+justify-content: center;
+   }

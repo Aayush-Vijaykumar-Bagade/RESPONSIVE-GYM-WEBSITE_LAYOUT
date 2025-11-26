@@ -1,0 +1,229 @@
+body{
+    background-color: lab(13.06% 1.42 0.51);
+
+}
+
+.nav-item{
+    /* color: red; */
+    text-align: center;
+   font-weight: bolder;    
+   font-size:larger;
+}
+
+
+.collapse{
+    width: 100%;
+    /* text-align: center; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    
+}
+
+#head{
+    padding: 20px;
+    /* font-size: xx-large; */
+    font-weight: 1000;
+    color: white;
+    padding-left: 15%;
+}
+#mid{
+    width: 100%;
+    height: 100vh;
+    /* border: 1px solid red; */
+background-color: rgba(36, 33, 33, 0.715);
+background-image: url(/image/potraite3.jpg);
+background-size: cover;
+}
+#mid2{
+    width: 100%;
+    height: 100px;
+    padding: 5px;
+    background-color: #ff0000f6;
+}
+#mid3{
+    
+    width: 100%;
+    /* height: 100vh;   */
+    /* border: 1px solid red; */
+    /* border-left: 5px solid yellow; */
+}
+.box1{
+ 
+ width: 100%; height: 50%; 
+ 
+ /* border-right: 2px solid red; */
+  /* border-left: 2px solid red; */
+ /* border-bottom: 2px solid red; */
+  /* border-top: 2px solid red; */
+}
+
+.box2{
+color: white; height: 50%; 
+background-color: rgba(36, 33, 33, 0.866);
+padding-bottom: 30px;
+/* padding-bottom:15%; */
+padding-left:10%;
+padding: 40px;
+
+}
+
+
+#h4{
+    color: white;
+}
+
+
+#letsgo{
+    background-color: rgb(9, 234, 9);
+     height: 20vh;
+      justify-content: center; 
+      align-items: center; 
+      display: flex;
+       flex-direction: column; 
+       text-align: center;
+}
+
+
+
+
+#newsletter{
+    border: none;
+    padding: 20px;
+    
+   }
+   #l{
+    margin-top: 15px;
+   }
+   .fa-brands{
+  margin-left: 15px;
+  padding: 10px;
+   }
+   #icon{
+    display: flex;
+     flex-direction: row;
+     align-items: center;
+    align-content: center;
+justify-content: center;
+   }
+
+   #l{
+    list-style: none;
+   }
+
+
+
+   .fa-brands{
+    
+  margin-left: 15px;
+  padding: 10px;
+   }
+   
+   #icon{
+    display: flex;
+     flex-direction: row;
+     align-items: center;
+    align-content: center;
+justify-content: center;
+   }
+
+
+
+@media (min-width:768px) {
+  
+
+#mid{
+ background-image: url(/image/midimage_2.jpg);
+ background-size: cover;
+}
+}
+
+
+
+@media (min-width:1024px) {
+
+#mid{
+    background-image: url(/image/landscape3.avif);
+    background-size: cover;
+}
+
+#foot{
+    /* width: 100%;
+    height: 40vh; */
+    background-image: url(/image/landscape2.jpg);
+    background-size: cover;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (min-width:1024px) {
+    #h4{
+        font-size: x-large;
+        font-weight: 500;
+        font-family: 'Times New Roman', Times, serif;
+        padding-top: 20px;
+        color: white;
+    }
+    #mid{
+        background-image:url(/image/chatgpt_aboutus.png);
+        background-size: cover;
+    }
+    #mid3{
+display: flex;
+
+    }
+    .box1{
+        width: 50%;
+        height: 100%;
+
+    }
+     .box2{
+        width: 50%;
+        height: 100%;
+        padding-bottom:0%;
+
+
+    }
+    
+}

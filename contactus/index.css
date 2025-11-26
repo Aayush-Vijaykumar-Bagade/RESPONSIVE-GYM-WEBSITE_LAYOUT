@@ -1,0 +1,134 @@
+  body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f7f7f7; }
+
+
+
+
+
+
+  
+.collapse{
+    width: 100%;
+    /* text-align: center; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    
+}
+
+.nav-item{
+    /* color: red; */
+    text-align: center;
+   font-weight: bolder;    
+   font-size:larger;
+}
+
+    /* HERO */
+    .hero {
+      background:url('https://images.unsplash.com/photo-1554284126-aa88f22d8b74') center/cover no-repeat;
+
+      padding:90px 20px;
+       color:#fff;
+        text-align:center;
+    }
+
+    .hero h1 {
+       font-size:48px;
+       margin-bottom:10px;
+         }
+
+    .hero p {
+       font-size:18px;
+        max-width:700px;
+         margin:auto; 
+        }
+
+    /* SECTION */
+    .section {
+       padding:50px 20px; 
+       max-width:1100px;
+        margin:auto;
+       }
+
+    .grid-2
+     { display:grid; 
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+       gap:25px; 
+      }
+
+    /* CONTACT CARDS */
+    .card {
+       background-color:lightyellow;
+        padding:25px;
+         border-radius:10px;
+
+box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;    }
+    .card h3 {
+       margin-top:0;
+        color:#ff5e00; 
+        font-size:22px;
+       }
+
+    /* FORM */
+    form {
+       background-color:lightyellow;
+        padding:30px;
+         border-radius:10px; 
+box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;         }
+
+
+    form label {
+       font-weight:bold;
+        display:block; 
+        margin-top:15px;
+       }
+
+    form input, form select, form textarea {
+      width:100%;
+       padding:12px;
+        margin-top:5px;
+
+      border:1px solid #ccc;
+       border-radius:6px;
+       font-size:15px;
+
+    }
+
+    input::placeholder{
+      color: orangered;
+    }
+   
+    form button {
+      margin-top:20px; padding:12px 25px; font-size:16px;
+      background:#ff5e00; color:#fff; border:none; border-radius:8px;
+      cursor:pointer; font-weight:bold;
+    }
+
+    /* MAP SECTION */
+    .map-container { 
+      margin-top:30px; 
+      border-radius:20px;
+       overflow:hidden;
+box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;    }
+    iframe {
+       width:100%; 
+       height:400px;
+        border:0; 
+    }
+
+
+    
+   .fa-brands{
+    
+  margin-left: 15px;
+  padding: 10px;
+   }
+   
+   #icon{
+    display: flex;
+     flex-direction: row;
+     align-items: center;
+    align-content: center;
+justify-content: center;
+   }
